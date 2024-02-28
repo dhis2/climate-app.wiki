@@ -4,3 +4,4 @@
 * Maximum 5 years for daily values
 * Add explanation for the climate change chart
 * Add warning if selecting if generating a lot of data values
+* Speed up chart animation
