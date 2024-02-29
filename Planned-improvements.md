@@ -1,3 +1,4 @@
+* Add description that this is a pilot app within the DHIS2 C&H project
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * fix: Daily / Monthly toggle is more suited to our [SegmentedControl](https://ui.dhis2.nu/demo/?path=/story/segmented-control--default) than buttons
 * improvement: keep selected org unit visible/highlighted when refreshing the page (right now it keeps it selected, but OU tree resets to collapsed)
