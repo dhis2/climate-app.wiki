@@ -1,9 +1,9 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
-* improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * Add a short explanation to temperature anomaly chart (climate change)
- 
-* Maximum 5 years for daily values
-* Add warning if selecting if generating a lot of data values
+* Add an explantation for reference periods
+* Maximum 5 years for monthly values
+* Maximum 2 years for daily values
+* improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
 DONE: 
 * Support 1961–1990 reference period to observe long-term climate change (recommended by WMO) 
