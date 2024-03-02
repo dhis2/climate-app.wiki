@@ -1,8 +1,6 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
 * Add a short explanation to temperature anomaly chart (climate change)
 * Add an explantation for reference periods
-* Maximum 5 years for monthly values
-* Maximum 2 years for daily values
 * Extra margin around chart legend
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
@@ -13,5 +11,7 @@ DONE:
 * fix: Daily / Monthly toggle is more suited to our [SegmentedControl](https://ui.dhis2.nu/demo/?path=/story/segmented-control--default) than buttons
 * improvement: keep selected org unit visible/highlighted when refreshing the page (right now it keeps it selected, but OU tree resets to collapsed)
 * improvement: Climate change chart could potentially have the month in it's title (e.g. Temperature anomaly: February). I didn't notice the select so I thought it was year-averaged
+* Maximum 60 months for monthly values
+* Maximum 1000 days for daily values
 * Improve download capabilities (color charts)
 * Speed up chart animation
