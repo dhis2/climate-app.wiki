@@ -1,7 +1,6 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
 * Add a short explanation to temperature anomaly chart (climate change)
 * Add an explantation for reference periods
-* Extra margin around chart legend
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
 DONE: 
@@ -14,4 +13,5 @@ DONE:
 * Maximum 60 months for monthly values
 * Maximum 1000 days for daily values
 * Improve download capabilities (color charts)
+* Extra margin around chart legend
 * Speed up chart animation
