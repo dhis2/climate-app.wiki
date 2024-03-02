@@ -1,5 +1,4 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
-
 * Add an explantation for reference periods
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
