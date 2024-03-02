@@ -3,6 +3,7 @@
 * Add an explantation for reference periods
 * Maximum 5 years for monthly values
 * Maximum 2 years for daily values
+* Extra margin around chart legend
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
 DONE: 
