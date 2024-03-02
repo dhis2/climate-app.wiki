@@ -1,10 +1,11 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
-* Add a short explanation to temperature anomaly chart (climate change)
+
 * Add an explantation for reference periods
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 
 DONE: 
 * Support 1961–1990 reference period to observe long-term climate change (recommended by WMO) 
+* Add a short explanation to temperature anomaly chart (climate change)
 * improvement: tooltip explainer for the icon suffixes of org. unit names (for boundary or point)
 * Add credits to chart (to include in download)
 * fix: Daily / Monthly toggle is more suited to our [SegmentedControl](https://ui.dhis2.nu/demo/?path=/story/segmented-control--default) than buttons
