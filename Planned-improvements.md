@@ -1,11 +1,12 @@
 * Add description that this is a pilot app within the DHIS2 C&H project
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * Add a short explanation to temperature anomaly chart (climate change)
-* Support 1961–1990 reference period to observe long-term climate change (recommended by WMO)  
+ 
 * Maximum 5 years for daily values
 * Add warning if selecting if generating a lot of data values
 
 DONE: 
+* Support 1961–1990 reference period to observe long-term climate change (recommended by WMO) 
 * improvement: tooltip explainer for the icon suffixes of org. unit names (for boundary or point)
 * Add credits to chart (to include in download)
 * fix: Daily / Monthly toggle is more suited to our [SegmentedControl](https://ui.dhis2.nu/demo/?path=/story/segmented-control--default) than buttons
