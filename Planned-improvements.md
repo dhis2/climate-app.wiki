@@ -4,7 +4,10 @@
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * improvement: add some kind of checkbox / toggle to "don't show this page when I open app" for the Home page. I figure after a few opens a user will want the Explore data tab?
 
-DONE in version 1.0.0: 
+DONE in version 1.1.1 [NOT RELEASED]: 
+* 
+
+DONE in version 1.1.0 [RELEASED]: 
 * Add description that this is a pilot app within the DHIS2 C&H project
 * Support 1961–1990 reference period to observe long-term climate change (recommended by WMO) 
 * Add a short explanation to temperature anomaly chart (climate change)
