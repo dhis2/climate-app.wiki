@@ -1,8 +1,11 @@
 Improvements: 
-* Make the app work for DHIS 2.37 (Abyot)
+* Limit the number of values for one import (50,000?) 
 * Add an explantation for reference periods
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * improvement: add some kind of checkbox / toggle to "don't show this page when I open app" for the Home page. I figure after a few opens a user will want the Explore data tab?
+
+DONE in version 1.1.2 [RELEASED]: 
+* Make the app work for DHIS 2.37 (Abyot)
 
 DONE in version 1.1.1 [RELEASED]: 
 * Add warning and avoid crash if there is no EE Data for the period selected (Bjørn) 
