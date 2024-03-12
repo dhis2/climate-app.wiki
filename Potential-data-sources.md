@@ -1,0 +1,7 @@
+CAMS Air Pollution: https://aerosol-alerts.atmosphere.copernicus.eu/about/
+
+ERA5-HEAT: https://cds.climate.copernicus.eu/cdsapp#!/dataset/derived-utci-historical?tab=overview
+
+10 days weather forecast: https://api.met.no/weatherapi/locationforecast/2.0/documentation
+
+Downscaling temperature data: https://www.mdpi.com/2072-4292/15/18/4441
