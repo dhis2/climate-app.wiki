@@ -1,3 +1,6 @@
+## Humidity
+https://en.wikipedia.org/wiki/Humidity
+
 ## Air pollution
 
 **Copernicus Atmosphere Monitoring Service (CAMS)**
