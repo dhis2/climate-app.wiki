@@ -1,18 +1,18 @@
-# Air pollution
+## Air pollution
 
-## Copernicus Atmosphere Monitoring Service (CAMS) 
+**Copernicus Atmosphere Monitoring Service (CAMS)**
 https://developers.google.com/earth-engine/datasets/catalog/ECMWF_CAMS_NRT
 https://aerosol-alerts.atmosphere.copernicus.eu/about/
 
-# Heat
+## Heat
 
-ERA5-HEAT
+**ERA5-HEAT**
 https://cds.climate.copernicus.eu/cdsapp#!/dataset/derived-utci-historical?tab=overview
 
-# Weather forecasts
+## Weather forecasts
 
-10 days weather forecast
+**10 days weather forecast**
 https://api.met.no/weatherapi/locationforecast/2.0/documentation
 
-# Temperature
+## Temperature
 Downscaling temperature data: https://www.mdpi.com/2072-4292/15/18/4441
