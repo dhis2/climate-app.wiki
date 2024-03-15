@@ -1,5 +1,6 @@
 ## Humidity
 https://en.wikipedia.org/wiki/Humidity
+[Definition](https://codes.ecmwf.int/grib/param-db/157) / [Calculation](https://earthscience.stackexchange.com/questions/24156/era5-single-level-calculate-relative-humidity)
 
 ## Air pollution
 
