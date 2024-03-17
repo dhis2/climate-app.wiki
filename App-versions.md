@@ -1,20 +1,20 @@
-DONE in version 1.2.0: 
+DHIS2 Climate Data 1.2.0: 
 * Explore and import dewpoint temperature and relative humidity
 * Switch form grey to light blue colour for precipitation normals to make it more visible
 
-DONE in version 1.1.4: 
+DHIS2 Climate Data 1.1.4: 
 * Support response format for DHIS2 version 2.37
 
-DONE in version 1.1.3: 
+DHIS2 Climate Data 1.1.3: 
 * Restrict import to 50,000 values
 
-DONE in version 1.1.2: 
+DHIS2 Climate Data 1.1.2: 
 * Make the app work for DHIS 2.37 (Abyot)
 
-DONE in version 1.1.1: 
+DHIS2 Climate Data 1.1.1: 
 * Add warning and avoid crash if there is no EE Data for the period selected (Bjørn) 
 
-DONE in version 1.1.0: 
+DHIS2 Climate Data 1.1.0: 
 * Add description that this is a pilot app within the DHIS2 C&H project
 * Support 1961–1990 reference period to observe long-term climate change (recommended by WMO) 
 * Add a short explanation to temperature anomaly chart (climate change)
