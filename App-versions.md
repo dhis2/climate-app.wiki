@@ -1,9 +1,3 @@
-Improvements: 
-* Limit the number of values for one import (50,000?) 
-* Add an explantation for reference periods
-* improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
-* improvement: add some kind of checkbox / toggle to "don't show this page when I open app" for the Home page. I figure after a few opens a user will want the Explore data tab?
-
 DONE in version 1.2.0: 
 * Explore and import dewpoint temperature and relative humidity
 * Switch form grey to light blue colour for precipitation normals to make it more visible
