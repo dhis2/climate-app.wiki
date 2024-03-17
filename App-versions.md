@@ -1,3 +1,6 @@
+DHIS2 Climate Data 1.2.1: 
+* Relative humidity calculation fix
+
 DHIS2 Climate Data 1.2.0: 
 * Explore and import dewpoint temperature and relative humidity
 * Switch form grey to light blue colour for precipitation normals to make it more visible
