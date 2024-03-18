@@ -26,7 +26,6 @@ Improvements:
 https://community.dhis2.org/t/can-i-create-a-custom-visualization-in-the-dashboard-from-third-party-api/51285/9
 
 ## Climsoft support (separate app?)
-https://climsoft.org
-https://www.met-elearning.org/course/view.php?id=58#section-2
-https://www.met-elearning.org/pluginfile.php/15873/mod_label/intro/ClimsoftV4_User_Manual_Feb_2022.pdf
-
+[Climsoft](https://climsoft.org) | 
+[Community](https://www.met-elearning.org/course/view.php?id=58#section-2) | 
+[User manual](https://www.met-elearning.org/pluginfile.php/15873/mod_label/intro/ClimsoftV4_User_Manual_Feb_2022.pdf)
