@@ -2,7 +2,6 @@ Improvements:
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
 * improvement: add some kind of checkbox / toggle to "don't show this page when I open app" for the Home page. I figure after a few opens a user will want the Explore data tab?
 
-* It would be beneficial to import normal/relative temperatures into the core analytics of DHIS2, as currently, this is only previewed on the app. We could also create indicators to calculate temperature anomalies once this has been imported.
 * Scheduling imports of larger data volumes could also be considered. This is particularly useful when importing data for multiple periods across various organization units.
 * Could we develop a metadata package to facilitate the setup of the climate app with key variables outlined in the user guide? This would include data elements, data sets, indicators and groups with the correct configurations.
 * Can add more climate parameters such as rainfall, humidity, and air quality, as these play a crucial role in modeling malaria and respiratory infections.
@@ -17,6 +16,9 @@ Improvements:
 * Forecast / Predictions into the app 
 * Show blocks of rainfall 
 * IRI integration
+
+### Import climate normals
+It would be beneficial to import normal/relative temperatures into the core analytics of DHIS2, as currently, this is only previewed on the app. We could also create indicators to calculate temperature anomalies once this has been imported.
 
 ### Dashboard widget
 "it’s pretty easy to support embedding the climate app charts on the dashboard, just need to define a plugin entrypoint in app platform"
