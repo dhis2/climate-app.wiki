@@ -7,9 +7,8 @@ Improvements:
 * Can add more climate parameters such as rainfall, humidity, and air quality, as these play a crucial role in modeling malaria and respiratory infections.
 * It is important to establish a demo instance for climate health based on our Laos HMIS demo. This instance can be utilised for training purposes and public demos
 
-* Allow metadata to be imported
-* Scheduler - automatic imports
-* Share 50 variables we have available
+* Explore data: Include data table under "Explore data" with download support 
+* Data import: Possibility to choose other periods: like weekly or monthly 
 * Show weekly data in the app
 * Charts -> inspire DV
 * Maps inside app
