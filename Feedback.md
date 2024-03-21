@@ -9,6 +9,7 @@ Improvements:
 
 * Explore data: Include data table under "Explore data" with download support 
 * Data import: Possibility to choose other periods: like weekly or monthly 
+* Data import: Possibility to import climate data for all org units (avoid 50,000 limit)
 * Show weekly data in the app
 * Charts -> inspire DV
 * Maps inside app
