@@ -1,4 +1,7 @@
 DHIS2 Climate Data 1.2.1: 
+* Show message if there is no climate data available for an org unit. This can happen in costal areas and for smaller islands. 
+
+DHIS2 Climate Data 1.2.1: 
 * Relative humidity calculation fix
 
 DHIS2 Climate Data 1.2.0: 
