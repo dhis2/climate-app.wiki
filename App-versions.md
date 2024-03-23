@@ -1,4 +1,4 @@
-DHIS2 Climate Data 1.2.1: 
+DHIS2 Climate Data 1.2.2: 
 * Show message if there is no climate data available for an org unit. This can happen in costal areas and for smaller islands. 
 
 DHIS2 Climate Data 1.2.1: 
