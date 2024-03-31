@@ -18,7 +18,7 @@ Improvements:
 * IRI integration
 
 ### No recent data from ERA5-Land
-There are some disruptions from the Copernicus Climate Data store where the data originates: https://confluence.ecmwf.int/display/CUSF/A+new+CDS+soon+to+be+launched+-+expect+some+disruptions - will add a notice about it in the next version of the app. Let's hope they fix it soon.
+There are some disruptions from the Copernicus Climate Data store where the data originates: https://forum.ecmwf.int/t/a-new-cds-soon-to-be-launched-expect-some-disruptions/1607 - will add a notice about it in the next version of the app. Let's hope they fix it soon.
 
 ### Import climate normals
 It would be beneficial to import normal/relative temperatures into the core analytics of DHIS2, as currently, this is only previewed on the app. We could also create indicators to calculate temperature anomalies once this has been imported.
