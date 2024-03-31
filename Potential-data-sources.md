@@ -1,3 +1,6 @@
+## Landcover / Dynamic World
+[Dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) | Tutorial: [Part 1](https://developers.google.com/earth-engine/tutorials/community/introduction-to-dynamic-world-pt-1) | [Part 2](https://developers.google.com/earth-engine/tutorials/community/introduction-to-dynamic-world-pt-2) | [Part 3](https://developers.google.com/earth-engine/tutorials/community/introduction-to-dynamic-world-pt-3)
+
 ## Humidity
 https://en.wikipedia.org/wiki/Humidity
 [Definition](https://codes.ecmwf.int/grib/param-db/157) / [Calculation](https://earthscience.stackexchange.com/questions/24156/era5-single-level-calculate-relative-humidity)
