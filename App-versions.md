@@ -1,3 +1,12 @@
+DHIS2 Climate Data 1.2.5: 
+* Explore: Fix to support time series for areas smaller than pixel size + vertical scroll for org unit tree
+
+DHIS2 Climate Data 1.2.4: 
+* Import: Fix to support min/max values for areas smaller than pixel size (version 2)
+
+DHIS2 Climate Data 1.2.3: 
+* Import: Fix to support min/max values for areas smaller than pixel size
+
 DHIS2 Climate Data 1.2.2: 
 * Show message if there is no climate data available for an org unit. This can happen in costal areas and for smaller islands. 
 
