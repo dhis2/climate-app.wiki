@@ -1,3 +1,8 @@
+DHIS2 Climate Data 1.3.0:
+* Explore: 10 days weather forecast for health facilites 
+* New settings page to set default start page and time zone
+* Show missing data warning if 2024 period is selected
+
 DHIS2 Climate Data 1.2.5: 
 * Explore: Fix to support time series for areas smaller than pixel size + vertical scroll for org unit tree
 
