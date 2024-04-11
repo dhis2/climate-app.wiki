@@ -1,6 +1,5 @@
 Improvements: 
 * improvement: use UI [Calendar](https://ui.dhis2.nu/demo/?path=/story/calendarinput--gregorian-with-english) for picking dates
-* improvement: add some kind of checkbox / toggle to "don't show this page when I open app" for the Home page. I figure after a few opens a user will want the Explore data tab?
 
 * Scheduling imports of larger data volumes could also be considered. This is particularly useful when importing data for multiple periods across various organization units.
 * Could we develop a metadata package to facilitate the setup of the climate app with key variables outlined in the user guide? This would include data elements, data sets, indicators and groups with the correct configurations.
@@ -16,9 +15,6 @@ Improvements:
 * Forecast / Predictions into the app 
 * Show blocks of rainfall 
 * IRI integration
-
-### No recent data from ERA5-Land
-There are some disruptions from the Copernicus Climate Data store where the data originates: https://forum.ecmwf.int/t/a-new-cds-soon-to-be-launched-expect-some-disruptions/1607 - will add a notice about it in the next version of the app. Let's hope they fix it soon.
 
 ### Import climate normals
 It would be beneficial to import normal/relative temperatures into the core analytics of DHIS2, as currently, this is only previewed on the app. We could also create indicators to calculate temperature anomalies once this has been imported.
