@@ -25,3 +25,8 @@ https://api.met.no/weatherapi/locationforecast/2.0/documentation
 
 ## Temperature
 Downscaling temperature data: https://www.mdpi.com/2072-4292/15/18/4441
+
+## Climate projections
+https://developers.google.com/earth-engine/datasets/catalog/NASA_GDDP-CMIP6
+
+Tutorial: https://kraaijenbrink.github.io/earthengine-workshop/climate-data-analysis.html
