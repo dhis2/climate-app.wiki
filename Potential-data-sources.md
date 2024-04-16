@@ -16,7 +16,11 @@ https://aerosol-alerts.atmosphere.copernicus.eu/about/
 **ERA5-HEAT**
 https://cds.climate.copernicus.eu/cdsapp#!/dataset/derived-utci-historical?tab=overview
 
+[Global Heat Resilience Service](https://earthobservations.org/solutions/incubators/global-heat-resilience-service) (no data yet)
+
 Article: https://www.carbonbrief.org/climate-change-made-west-africas-dangerous-humid-heatwave-10-times-more-likely/
+
+
 
 ## Weather forecasts
 
